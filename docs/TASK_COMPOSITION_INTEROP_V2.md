@@ -25,8 +25,8 @@ backend Future, Rx subscription or actor incarnation.
 
 ```atto
 scope tasks as s {
-  let users = s.spawn(fetchUsers())
-  let orders = s.spawn(fetchOrders())
+  let users = s.spawn(fetch_users())
+  let orders = s.spawn(fetch_orders())
   let (u, o) = await Task.all(users, orders)
   return combine(u, o)
 } // scope exits only after all owned children have physically retired
