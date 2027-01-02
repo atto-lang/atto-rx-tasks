@@ -13,9 +13,9 @@ pub routine main(): void {
       val int right_result = await right;
       stdio.println(left_result);
       stdio.println(right_result);
-      total = total + left_result + right_result;
+      set total <- total + left_result + right_result;
     }
-    next = next + 2;
+    set next <- next + 2;
   }
   stdio.println(total);
   return;
